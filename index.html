@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ============================================================
+         HOW TO USE THIS TEMPLATE
+         Search (Ctrl + F) for the word "TODO" to find everything
+         you need to replace with your own information.
+         ============================================================ -->
+
+    <!-- SEO: this is what Google and social media show about your site -->
+    <!-- TODO: change the title, description and your name -->
+    <title>Rhayan | Web Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Rhayan, an aspiring web developer who builds clean, responsive websites with HTML, CSS and JavaScript.">
+    <meta name="keywords" content="portfolio, web developer, HTML, CSS, JavaScript, Rhayan">
+    <meta name="author" content="Rhayan">
+    <meta name="theme-color" content="#000000">
+
+    <!-- Preview card when your link is shared (Facebook, Messenger, etc.) -->
+    <!-- TODO: replace the url with your real website link after deployment -->
+    <meta property="og:title" content="Rhayan | Web Developer Portfolio">
+    <meta property="og:description" content="Take a look at my projects, certificates and skills.">
+    <meta property="og:image" content="assets/img/profile.jpg">
+    <meta property="og:url" content="https://your-username.github.io/">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/jpeg" href="assets/img/profile.jpg">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <header>
+        <nav>
+            <!-- Logo / brand name. TODO: change to your own name or initials -->
+            <a href="#home" class="logo">Rhy<span></span></a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects &amp; Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Hamburger button (only shows on phones) -->
+            <button class="hamburger" id="hamburger" aria-label="Open menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===================== HOME ===================== -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p>Hello, it's me</p>
+                <h1>Rhayan Figura</h1>
+                <!-- The typing animation changes the words inside this span (see script.js) -->
+                <h2>I'm a <span class="auto-type"></span></h2>
+                <!-- TODO: write your own tagline (one short sentence about you) -->
+                <p class="tagline">A passionate web developer, working to improve and elevate my skills.</p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View My Work</a>
+                </div>
+
+                <div class="socials">
+                    <!-- TODO: replace each # with your real links -->
+                    <a href="https://www.facebook.com/share/1JgmsggLjE/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <!-- TODO: add your photo as assets/img/profile.jpg (square photo works best) -->
+                <img src="assets/img/profile.jpg" alt="Portrait of Rhayan Figura" width="350" height="350">
+            </div>
+        </section>
+
+
+        <!-- ===================== ABOUT ===================== -->
+        <section id="about" class="section">
+            <div class="section-title fade-in">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+
+            <!-- Short introduction -->
+            <div class="about-intro fade-in">
+                <!-- TODO: write 3 to 5 sentences: who you are, what you study, what you love, your goal -->
+                <p>
+                    Hi! I'm Rhayan, a 3rd year computer science student at Cavite State University-Bacoor.
+                    I enjoy building websites and learning how technology can solve real problems.
+                    I'm currently focusing on HTML, CSS and JavaScript, and my goal is to become a
+                    full-stack developer who builds useful and creative software.
+                </p>
+            </div>
+
+            <!-- Skills -->
+            <h3 class="sub-title fade-in">Skills</h3>
+            <div class="skills-grid">
+                <!-- Each skill card is one block. Copy and paste a block to add more skills. -->
+                <div class="card skill-card fade-in">
+                    <img src="assets/img/html-image.png" alt="HTML logo" loading="lazy">
+                    <h4>HTML</h4>
+                    <p>Page structure and semantic tags</p>
+                </div>
+                <div class="card skill-card fade-in">
+                    <img src="assets/img/css.png" alt="CSS logo" loading="lazy">
+                    <h4>CSS</h4>
+                    <p>Flexbox, Grid and responsive design</p>
+                </div>
+                <div class="card skill-card fade-in">
+                    <img src="assets/img/js.png" alt="JavaScript logo" loading="lazy">
+                    <h4>JavaScript</h4>
+                    <p>Interactivity and DOM manipulation</p>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <h3 class="sub-title fade-in">Education</h3>
+            <div class="card education fade-in">
+                <!-- TODO: change to your school and course -->
+                <h4>Cavite State University - Bacoor Campus</h4>
+                <p>Bachelor of Science in Computer Science</p>
+                <p class="small">2024 - Present</p>
+            </div>
+
+            <!-- What's next (shows your plan for improving the site) -->
+            <h3 class="sub-title fade-in">What I'm Working On Next</h3>
+            <div class="card roadmap fade-in">
+                <ul>
+                    <li>Learning more JavaScript and building small web apps</li>
+                    <li>Adding new projects to this portfolio every month</li>
+                    <li>Earning more certificates and listing them here</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- ===================== PROJECTS & CERTIFICATES ===================== -->
+        <section id="projects" class="section">
+            <div class="section-title fade-in">
+                <h2>Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="grid">
+                <!-- PROJECT CARD: copy this whole block to add another project -->
+                <article class="card project-card fade-in">
+                    <!-- TODO: add a screenshot, e.g. assets/img/project1.png -->
+                    <img src="assets/img/project1.png" alt="Screenshot of Project One" loading="lazy">
+                    <div class="card-body">
+                        <h3>Project One</h3>
+                        <!-- TODO: explain what it is, why you made it, and what you learned -->
+                        <p>Description of Project One.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card project-card fade-in">
+                    <img src="assets/img/project2.png" alt="Screenshot of Project Two" loading="lazy">
+                    <div class="card-body">
+                        <h3>Project Two</h3>
+                        <p>Description of Project Two.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card project-card fade-in">
+                    <img src="assets/img/project3.png" alt="Screenshot of Project Three" loading="lazy">
+                    <div class="card-body">
+                        <h3>Project Three</h3>
+                        <p>Description of Project Three.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Certificates -->
+            <div class="section-title fade-in">
+                <h2>Certificates</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="grid">
+                <!-- CERTIFICATE CARD: copy this whole block to add another certificate -->
+                <article class="card cert-card fade-in">
+                    <!-- TODO: add a picture of your certificate, e.g. assets/img/cert1.png -->
+                    <img src="assets/img/cert1.png" alt="Certificate One" loading="lazy">
+                    <div class="card-body">
+                        <h3>Certificate Title</h3>
+                        <p>Issued by: Organization Name</p>
+                        <p class="small">Month Year</p>
+                        
+                    </div>
+                </article>
+
+                <article class="card cert-card fade-in">
+                    <img src="assets/img/cert2.png" alt="Certificate Two" loading="lazy">
+                    <div class="card-body">
+                        <h3>Certificate Title</h3>
+                        <p>Issued by: Organization Name</p>
+                        <p class="small">Month Year</p>
+                        
+                    </div>
+                </article>
+
+                <article class="card cert-card fade-in">
+                    <img src="assets/img/cert3.png" alt="Certificate Three" loading="lazy">
+                    <div class="card-body">
+                        <h3>Certificate Title</h3>
+                        <p>Issued by: Organization Name</p>
+                        <p class="small">Month Year</p>
+                        
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="section">
+            <div class="section-title fade-in">
+                <h2>Contact Me</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Left side: your contact details -->
+                <div class="contact-info fade-in">
+                    <h3>Let's work together!</h3>
+                    <p>Have a question or want to collaborate? Send me a message and I'll reply as soon as I can.</p>
+                    <!-- TODO: replace with your real details -->
+                    <p><strong>Email:</strong> <a href="mailto:rhayanliad@gmail.com">rhayanliad@gmail.com</a></p>
+                    <p><strong>Location:</strong> Bacoor, Cavite, Philippines</p>
+                </div>
+
+                <!-- Right side: the form (set up EmailJS in script.js to make it send emails) -->
+                <form id="contact-form" class="contact-form fade-in">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit" class="btn">Send Message</button>
+                    <!-- The success / error message appears here -->
+                    <p id="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <!-- The year updates automatically (see script.js) -->
+        <p>Copyright &copy; <span id="year">2026</span> Rhayan Figura. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- Our own code -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
